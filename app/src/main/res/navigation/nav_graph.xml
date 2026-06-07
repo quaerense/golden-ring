@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/citiesFragment">
+
+    <fragment
+        android:id="@+id/citiesFragment"
+        android:name="com.goldenring.app.presentation.cities.CitiesFragment"
+        android:label="@string/tab_cities">
+        <action
+            android:id="@+id/action_cities_to_detail"
+            app:destination="@id/cityDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cityDetailFragment"
+        android:name="com.goldenring.app.presentation.citydetail.CityDetailFragment"
+        android:label="@string/city_detail" />
+
+    <fragment
+        android:id="@+id/interestsFragment"
+        android:name="com.goldenring.app.presentation.interests.InterestsFragment"
+        android:label="@string/tab_plan">
+        <action
+            android:id="@+id/action_interests_to_route"
+            app:destination="@id/routeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/routeFragment"
+        android:name="com.goldenring.app.presentation.route.RouteFragment"
+        android:label="@string/route_title" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.goldenring.app.presentation.favorites.FavoritesFragment"
+        android:label="@string/tab_favorites" />
+
+    <fragment
+        android:id="@+id/attractionDetailFragment"
+        android:name="com.goldenring.app.presentation.detail.AttractionDetailFragment"
+        android:label="@string/attraction_detail" />
+
+    <!-- Глобальное действие: открыть подробности достопримечательности из любого экрана. -->
+    <action
+        android:id="@+id/action_to_attraction_detail"
+        app:destination="@id/attractionDetailFragment" />
+</navigation>

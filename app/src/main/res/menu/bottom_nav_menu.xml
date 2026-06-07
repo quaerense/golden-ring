@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/citiesFragment"
+        android:icon="@drawable/ic_city"
+        android:title="@string/tab_cities" />
+    <item
+        android:id="@+id/interestsFragment"
+        android:icon="@drawable/ic_route"
+        android:title="@string/tab_plan" />
+    <item
+        android:id="@+id/favoritesFragment"
+        android:icon="@drawable/ic_star"
+        android:title="@string/tab_favorites" />
+</menu>

@@ -1,0 +1,46 @@
+name: Android CI
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main", "develop" ]
+
+jobs:
+  build:
+    name: Сборка, линт и тесты
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Установка JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Настройка Gradle
+        uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: '8.7'
+
+      - name: Генерация Gradle Wrapper
+        run: gradle wrapper --gradle-version 8.7
+
+      - name: Статический анализ (Ktlint)
+        run: ./gradlew ktlintCheck --stacktrace
+
+      - name: Модульные тесты
+        run: ./gradlew testDebugUnitTest --stacktrace
+
+      - name: Сборка debug APK
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Публикация APK как артефакта
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: warn

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Золотое кольцо</string>
+    <string name="tab_cities">Города</string>
+    <string name="tab_plan">Маршрут</string>
+    <string name="tab_favorites">Избранное</string>
+    <string name="city_detail">О городе</string>
+    <string name="attraction_detail">Подробнее</string>
+    <string name="attractions_header">Достопримечательности</string>
+    <string name="route_title">Ваш сценарий</string>
+    <string name="interests_title">Подбор поездки</string>
+    <string name="interests_subtitle">Выберите интересы и число дней — мы соберём персональный сценарий.</string>
+    <string name="days_value">Дней в поездке: %1$d</string>
+    <string name="generate_route">Сформировать сценарий</string>
+    <string name="add_favorite">☆ В избранное</string>
+    <string name="check_in">Я здесь был</string>
+    <string name="check_in_hint">Отметка станет доступна, когда вы окажетесь рядом с объектом.</string>
+    <string name="open_on_map">Открыть на карте</string>
+    <string name="cd_photo">Фотография</string>
+    <string name="cd_open">Открыть</string>
+    <string name="empty_favorites">Пока нет избранных мест. Откройте город и добавьте их в избранное.</string>
+</resources>
